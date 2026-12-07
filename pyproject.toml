@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-anomaly-ml"
+version = "0.1.0"
+description = "Machine-learning anomaly detection for SSH and web logs, benchmarked against rule-based detections"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Aryan Singh" }]
+dependencies = [
+    "security-log-pipeline @ git+https://github.com/arxan99/security-log-pipeline.git",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["lad"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

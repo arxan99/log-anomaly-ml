@@ -1,0 +1,99 @@
+{
+  "seeds": [
+    7,
+    11,
+    23,
+    42
+  ],
+  "rules": {
+    "recall": {
+      "mean": 0.409,
+      "min": 0.346,
+      "max": 0.527
+    },
+    "precision": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "false_alarms": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "isolation_forest": {
+    "recall": {
+      "mean": 0.43,
+      "min": 0.327,
+      "max": 0.58
+    },
+    "precision": {
+      "mean": 0.756,
+      "min": 0.545,
+      "max": 0.943
+    },
+    "false_alarms": {
+      "mean": 9.5,
+      "min": 2,
+      "max": 15
+    }
+  },
+  "lof": {
+    "recall": {
+      "mean": 0.767,
+      "min": 0.544,
+      "max": 0.962
+    },
+    "precision": {
+      "mean": 0.871,
+      "min": 0.841,
+      "max": 0.884
+    },
+    "false_alarms": {
+      "mean": 8.0,
+      "min": 5,
+      "max": 10
+    }
+  },
+  "xgboost": {
+    "recall": {
+      "mean": 0.74,
+      "min": 0.709,
+      "max": 0.772
+    },
+    "precision": {
+      "mean": 0.984,
+      "min": 0.953,
+      "max": 1.0
+    },
+    "false_alarms": {
+      "mean": 1.0,
+      "min": 0,
+      "max": 3
+    }
+  },
+  "xgboost_plus_lof": {
+    "recall": {
+      "mean": 0.966,
+      "min": 0.926,
+      "max": 1.0
+    },
+    "precision": {
+      "mean": 0.886,
+      "min": 0.859,
+      "max": 0.913
+    },
+    "false_alarms": {
+      "mean": 9.0,
+      "min": 6,
+      "max": 13
+    }
+  },
+  "lof_exfiltration_recall": {
+    "mean": 0.887,
+    "min": 0.706,
+    "max": 1.0
+  },
+  "normal_test_windows_per_day": 1093
+}

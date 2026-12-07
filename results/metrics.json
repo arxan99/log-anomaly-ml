@@ -1,0 +1,96 @@
+{
+  "train_days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05"
+  ],
+  "test_day": "2026-11-06",
+  "windows": {
+    "train": 4830,
+    "test": 1172,
+    "train_attack": 222,
+    "test_attack": 81
+  },
+  "rules": {
+    "precision": 1.0,
+    "recall": 0.346,
+    "false_alarms": 0,
+    "recall_by_attack": {
+      "credential_stuffing": 1.0,
+      "exfiltration": 0.0,
+      "password_spray": 1.0,
+      "sqli_xss": 1.0,
+      "ssh_bruteforce": 1.0,
+      "web_scan": 0.029
+    }
+  },
+  "isolation_forest": {
+    "precision": 0.825,
+    "recall": 0.58,
+    "false_alarms": 10,
+    "recall_by_attack": {
+      "credential_stuffing": 1.0,
+      "exfiltration": 0.842,
+      "password_spray": 1.0,
+      "sqli_xss": 0.0,
+      "ssh_bruteforce": 0.0,
+      "web_scan": 0.429
+    },
+    "roc_auc": 0.988,
+    "pr_auc": 0.801
+  },
+  "lof": {
+    "precision": 0.841,
+    "recall": 0.654,
+    "false_alarms": 10,
+    "recall_by_attack": {
+      "credential_stuffing": 1.0,
+      "exfiltration": 0.842,
+      "password_spray": 1.0,
+      "sqli_xss": 1.0,
+      "ssh_bruteforce": 1.0,
+      "web_scan": 0.286
+    },
+    "roc_auc": 0.991,
+    "pr_auc": 0.748
+  },
+  "xgboost": {
+    "precision": 1.0,
+    "recall": 0.728,
+    "false_alarms": 0,
+    "recall_by_attack": {
+      "credential_stuffing": 1.0,
+      "exfiltration": 0.0,
+      "password_spray": 1.0,
+      "sqli_xss": 1.0,
+      "ssh_bruteforce": 1.0,
+      "web_scan": 0.914
+    },
+    "roc_auc": 0.992,
+    "pr_auc": 0.927
+  },
+  "xgboost_plus_lof": {
+    "precision": 0.884,
+    "recall": 0.938,
+    "false_alarms": 10,
+    "recall_by_attack": {
+      "credential_stuffing": 1.0,
+      "exfiltration": 0.842,
+      "password_spray": 1.0,
+      "sqli_xss": 1.0,
+      "ssh_bruteforce": 1.0,
+      "web_scan": 0.943
+    }
+  },
+  "top_features": {
+    "log_bytes_max": 0.505,
+    "auth_fail": 0.128,
+    "frac_4xx": 0.096,
+    "frac_5xx": 0.063,
+    "gap_mean": 0.059,
+    "n_events": 0.036,
+    "path_len_mean": 0.028,
+    "auth_success": 0.019
+  }
+}
